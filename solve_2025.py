@@ -62,7 +62,6 @@ def solve_2025():
 
         for (val, expr) in generate_expressions(initial):
             if abs(val - TARGET) < 1e-9:
-                end_time = time.time()
                 print("Solution found!")
                 print(f"Permutation: {perm}")
                 print(f"Expression = {expr}")
